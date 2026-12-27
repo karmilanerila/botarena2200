@@ -95,4 +95,4 @@ It then appears in every bot picker, the leaderboard and version comparison.
 ![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/karmilanerila/botarena2200/rank.svg)
 ![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/karmilanerila/botarena2200/reward.svg)
 
-Bounty: https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
+[Bounty page on make.fun](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
