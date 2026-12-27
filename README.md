@@ -90,3 +90,6 @@ It then appears in every bot picker, the leaderboard and version comparison.
 - `screenshots/` — 1 live duel, 2 replay, 3 leaderboard, 4 version comparison
   (seed and log hash readable in 1 and 2).
 - `LICENSE` — MIT.
+
+![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)
+![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/karmilanerila/botarena2200/rank.svg)
